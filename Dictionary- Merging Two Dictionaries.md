@@ -1,7 +1,7 @@
 ## Dictionary Operations in Python: Merging Two Dictionaries
 
 ## 🎯 Aim
-To write a 
+To write a Python program that merges two dictionaries and combines their key-value pairs.
 
 ## 🧠 Algorithm
 1. Define two dictionaries `d1` and `d2` with some key-value pairs.
